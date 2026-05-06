@@ -1,0 +1,28 @@
+{
+  "Rwanda": {
+    "districts": [
+      {
+      "province": "Kigali city",
+       "districts": ["Kicukiro","Gasabo","Nyarugenge"]
+      },
+      {
+        "province": "Eastern province",
+        "districts": ["Nyagatare","Gatsibo","Kayonza","Rwamagana",
+          "Ngoma","Kirehe","Bugesera"]
+      },
+      {
+        "province": "Northern province",
+        "districts": ["Burera","Gakenke","Gicumbi","Musanze","Rulindo"]
+      },
+      {
+        "province": "Western province",
+        "districts": ["Karongi","Ngororero","Nyabihu","Nyamasheke",
+          "Rubavu","Rusizi","Rutsiro"]
+      },
+      {
+        "province": "Southern province",
+        "district": ["Kamonyi","Muhanga","Ruhango","Nyanza","Huye","Gisagara","Nyamagabe","Nyaruguru"]
+      }
+    ]
+  }
+}
